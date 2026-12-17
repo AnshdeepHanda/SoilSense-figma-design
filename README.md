@@ -16,8 +16,11 @@ UI/UX design for **SoilSense**, a soil-fertility analysis website (TIET capstone
 ### Full page
 ![Full-page desktop design](full-page.png)
 
-### Hero and soil input
-![Hero and soil input](hero-and-input.png)
+### Hero
+![Hero section and statistics strip](hero.png)
+
+### Soil input
+![Soil input: file upload and manual entry](soil-input.png)
 
 ### Analysis results
 ![Analysis results](results.png)
